@@ -1,0 +1,1628 @@
+{
+  "edition": "2026-12-01",
+  "revision": 1,
+  "prompt_version": "3.2.1",
+  "generated_hkt": "2026-12-01T07:13+08:00",
+  "us_session": "2026-11-30",
+  "quotes": [
+    {
+      "instrument": "S&P 500 (cash)",
+      "level": "7,344.73",
+      "units": "index",
+      "change": "+0.65%",
+      "baseline": "Friday cash close 7,297.49",
+      "observed_hkt": "2026-12-01T05:00+08:00",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/01d37d1c7da807972b4c6e288369340b",
+      "status": "ok",
+      "note": "US cash close, index points.",
+      "stale": false
+    },
+    {
+      "instrument": "Nasdaq Composite (cash)",
+      "level": "24,479.21",
+      "units": "index",
+      "change": "+1.45%",
+      "baseline": "Friday cash close 24,129.50",
+      "observed_hkt": "2026-12-01T05:00+08:00",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/01d37d1c7da807972b4c6e288369340b",
+      "status": "ok",
+      "note": "US cash close, index points.",
+      "stale": false
+    },
+    {
+      "instrument": "VIX",
+      "level": "21.96",
+      "units": "index",
+      "change": "−7.77%",
+      "baseline": "Friday index close 23.81",
+      "observed_hkt": "2026-12-01T05:15+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "status": "ok",
+      "note": "Cboe volatility index, points. Closing quote.",
+      "stale": false
+    },
+    {
+      "instrument": "US 2-year yield",
+      "level": "4.74%",
+      "units": "percent",
+      "change": "+5bp",
+      "baseline": "Friday Treasury daily curve 4.69%",
+      "observed_hkt": "2026-12-01T04:30+08:00",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "status": "ok",
+      "note": "Treasury daily par yield, 30 Nov US date, from inputs near 15:30 EST.",
+      "stale": false
+    },
+    {
+      "instrument": "US 10-year yield",
+      "level": "4.93%",
+      "units": "percent",
+      "change": "−1bp",
+      "baseline": "Friday Treasury daily curve 4.94%",
+      "observed_hkt": "2026-12-01T04:30+08:00",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "status": "ok",
+      "note": "Treasury daily par yield, 30 Nov US date, from inputs near 15:30 EST.",
+      "stale": false
+    },
+    {
+      "instrument": "US 10-year real yield (TIPS)",
+      "level": "2.78%",
+      "units": "percent",
+      "change": "−1bp",
+      "baseline": "Friday Treasury real curve 2.79%",
+      "observed_hkt": "2026-12-01T04:30+08:00",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202611",
+      "status": "ok",
+      "note": "Treasury daily par real yield, 30 Nov US date, from inputs near 15:30 EST.",
+      "stale": false
+    },
+    {
+      "instrument": "DXY",
+      "level": "104.423",
+      "units": "index",
+      "change": "+0.40%",
+      "baseline": "Friday provider daily bar 104.010",
+      "observed_hkt": "2026-12-01T07:04+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "status": "ok",
+      "note": "ICE US Dollar Index, index points. Latest comparison is to Friday; provider lacks a separate Monday close.",
+      "stale": false
+    },
+    {
+      "instrument": "USD/JPY",
+      "level": "159.616",
+      "units": "JPY per USD",
+      "change": "Unavailable",
+      "baseline": "Comparable prior 17:00 New York quote unavailable",
+      "observed_hkt": "2026-12-01T07:14+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/JPY=X/",
+      "status": "ok",
+      "note": "Yen per dollar, early Asia.",
+      "stale": false
+    },
+    {
+      "instrument": "USD/CNH",
+      "level": "6.6515",
+      "units": "CNH per USD",
+      "change": "Unavailable",
+      "baseline": "Comparable prior 17:00 New York quote unavailable",
+      "observed_hkt": "2026-12-01T07:14+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNH=X/",
+      "status": "ok",
+      "note": "Offshore yuan per dollar, early Asia.",
+      "stale": false
+    },
+    {
+      "instrument": "Gold spot XAU/USD",
+      "level": "3,630.40",
+      "units": "USD/troy oz",
+      "change": "+0.13%",
+      "baseline": "Kitco reopened session reference 3,625.80",
+      "observed_hkt": "2026-12-01T07:14+08:00",
+      "source": "Kitco",
+      "url": "https://www.kitco.com/charts/gold",
+      "status": "ok",
+      "note": "Kitco XAU/USD spot bid, USD per troy ounce.",
+      "stale": false
+    },
+    {
+      "instrument": "Gold futures COMEX GCG27 (February 2027)",
+      "level": "3,653.90",
+      "units": "USD/troy oz",
+      "change": "−0.40%",
+      "baseline": "Friday February-contract daily bar 3,668.50",
+      "observed_hkt": "2026-12-01T07:04+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GCG27.CMX/",
+      "status": "ok",
+      "note": "February COMEX GCG27 last trade, USD per troy ounce; change spans the weekend and Monday.",
+      "stale": false
+    },
+    {
+      "instrument": "WTI front month futures (CLF27, Jan 2027)",
+      "level": "82.45",
+      "units": "USD/barrel",
+      "change": "−0.76%",
+      "baseline": "Friday CLF27 settlement 83.08",
+      "observed_hkt": "2026-12-01T07:04+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CLF27.NYM/",
+      "status": "ok",
+      "note": "January NYMEX CLF27 last trade, USD per barrel; change spans the weekend and Monday.",
+      "stale": false
+    },
+    {
+      "instrument": "Bitcoin",
+      "level": "59,555.73",
+      "units": "USD",
+      "change": "−0.67%",
+      "baseline": "Previous completed UTC day 59,959.48",
+      "observed_hkt": "2026-12-01T07:14+08:00",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "status": "ok",
+      "note": "USD per bitcoin. Continuous trading.",
+      "stale": false
+    },
+    {
+      "instrument": "Fed funds target / EFFR",
+      "level": "3.75% to 4.00% / 3.88%",
+      "units": "percent",
+      "change": "0.00%",
+      "baseline": "Previous US cash session target range unchanged",
+      "observed_hkt": "2026-12-01T07:14+08:00",
+      "source": "Federal Reserve H.15 / FRED",
+      "url": "https://fred.stlouisfed.org/series/DFF",
+      "status": "ok",
+      "note": "Target last changed 16 Sep 2026. Effective rate 3.88% for 27 Nov US date, latest available in FRED.",
+      "stale": true
+    }
+  ],
+  "gold": {
+    "bias": "Downward",
+    "confidence": "Medium",
+    "drivers": [
+      {
+        "driver": "US dollar",
+        "evidence": "The ICE index reached 104.423 at 07:04 HKT, versus 104.010 on Friday’s provider bar. Reuters cited the firmer dollar as a drag because it makes dollar-priced bullion more expensive abroad.",
+        "push": "Down",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+        "extra": "https://ca.marketscreener.com/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-ce7851dedf8ef02d",
+        "why": ""
+      },
+      {
+        "driver": "US real and nominal yields",
+        "evidence": "Official US Treasury 10-year real and nominal yields both slipped 1bp from Friday, to 2.78% and 4.93% respectively. The lower long real yield marginally cuts the cost of holding a non-yielding asset. The two-year yield rose to 4.74%.",
+        "push": "Mixed",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202611",
+        "extra": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+        "why": "Slightly lower long real yields can lower the cost of holding gold. The higher two-year yield may work the other way via the return on shorter bonds."
+      },
+      {
+        "driver": "Fed expectations",
+        "evidence": "Investing.com’s 06:55 HKT snapshot put a 25bp December hike at 97.8%, up from 95.8%. Expectations for near-term tightening increased the appeal of interest-bearing alternatives.",
+        "push": "Down",
+        "url": "https://www.investing.com/central-banks/fed-rate-monitor",
+        "extra": "https://ca.marketscreener.com/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-ce7851dedf8ef02d",
+        "why": ""
+      },
+      {
+        "driver": "Risk and geopolitics",
+        "evidence": "AP reported that Israel held back from a planned strike on Iran after failing to obtain US support. Separate AP reporting said the British military counted 20 ships attacked in the Strait of Hormuz in November.",
+        "push": "Mixed",
+        "url": "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7",
+        "extra": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+        "why": "The deferred strike may reduce the immediate need for havens. Continuing attacks near Hormuz may sustain some haven demand."
+      },
+      {
+        "driver": "Official and physical demand",
+        "evidence": "The SPDR archive now includes 27 Nov at 1,027.88 tonnes, the same as 25 Nov. The new report leaves the net holdings signal unchanged. No fresh comparable central-bank or physical-demand reading was verified.",
+        "push": "Neutral",
+        "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
+        "extra": null,
+        "why": ""
+      },
+      {
+        "driver": "Gold-specific flows",
+        "evidence": "The delayed CFTC report released 30 Nov shows large speculators cut their futures-only net long by 8,783 contracts to 157,349 as of 24 Nov, a newly published reduction in bullish exposure. The positions predate the latest trading session.",
+        "push": "Down",
+        "url": "https://cot-reports.com/cot-report-smart-money/gold/",
+        "extra": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
+        "why": ""
+      }
+    ],
+    "competing": "The stronger dollar and renewed hike pricing weighed on gold. Short yields rose even as long real yields edged lower, and the geopolitical signals were mixed. The larger US session decline and the small rebound after the market reopened describe separate windows.",
+    "would_change": "<a href=\"https://www.newyorkfed.org/research/calendars/i-dec26.html\">US ISM manufacturing and JOLTS are both due Tuesday at 23:00 HKT</a>. Together they could shift rate expectations if orders or job openings surprise.",
+    "driver_check": [
+      {
+        "driver": "US dollar",
+        "channel": "Stronger dollar",
+        "evidence_supported": "yes",
+        "checked": [
+          "https://finance.yahoo.com/quote/DX-Y.NYB/",
+          "https://ca.marketscreener.com/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-ce7851dedf8ef02d"
+        ],
+        "proposed": "Down",
+        "verifier": "Down",
+        "final": "Down",
+        "note": "The raw Yahoo response confirms 104.423 at 07:04:53 HKT above Friday's daily-bar 104.010, consistent with Reuters's firm-dollar explanation."
+      },
+      {
+        "driver": "US real and nominal yields",
+        "channel": "Lower long real and nominal yields versus higher two-year yield",
+        "evidence_supported": "yes",
+        "checked": [
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202611",
+          "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+        ],
+        "proposed": "Up",
+        "verifier": "Mixed",
+        "final": "Mixed",
+        "note": "Treasury confirms long real and nominal yields fell 1bp to 2.78% and 4.93% while the two-year rose 5bp to 4.74%, so lower long opportunity cost supports gold as higher short yields may oppose it.",
+        "fix": {
+          "push": "Mixed",
+          "why": "Slightly lower long real yields can lower the cost of holding gold. The higher two-year yield may work the other way via the return on shorter bonds."
+        }
+      },
+      {
+        "driver": "Fed expectations",
+        "channel": "Greater expected December tightening",
+        "evidence_supported": "partly",
+        "checked": [
+          "https://www.investing.com/central-banks/fed-rate-monitor",
+          "https://ca.marketscreener.com/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-ce7851dedf8ef02d"
+        ],
+        "proposed": "Down",
+        "verifier": "Down",
+        "final": "Down",
+        "note": "The monitor verifies December's 97.8% quarter-point probability versus 95.8%, but its available timestamp is 06:55 HKT rather than the packet's 06:25. Reopened source showed unchanged probabilities and the newer 06:55 HKT time, now cited."
+      },
+      {
+        "driver": "Risk and geopolitics",
+        "channel": "Reduced immediate strike risk versus persistent shipping stress",
+        "evidence_supported": "yes",
+        "checked": [
+          "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7",
+          "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+        ],
+        "proposed": "Mixed",
+        "verifier": "Mixed",
+        "final": "Mixed",
+        "note": "AP confirms Israel held back a planned strike and reports continued Hormuz shipping attacks, so reduced immediate escalation may lower haven demand while persistent maritime stress may support it."
+      },
+      {
+        "driver": "Official and physical demand",
+        "channel": "Unchanged GLD holdings",
+        "evidence_supported": "yes",
+        "checked": [
+          "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld"
+        ],
+        "proposed": "Neutral",
+        "verifier": "Neutral",
+        "final": "Neutral",
+        "note": "The issuer workbook confirms November 27 holdings of 1,027.88 tonnes, equal to November 25, producing no new directional holdings change."
+      },
+      {
+        "driver": "Gold-specific flows",
+        "channel": "Newly disclosed reduction in speculative net longs",
+        "evidence_supported": "yes",
+        "checked": [
+          "https://cot-reports.com/cot-report-smart-money/gold/",
+          "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+        ],
+        "proposed": "Down",
+        "verifier": "Down",
+        "final": "Down",
+        "note": "The COT source verifies November 24 net longs fell by 8,783 to 157,349 and the delayed November 30 release makes the reduction fresh information about older positions."
+      }
+    ]
+  },
+  "calendar": [
+    {
+      "hkt": "2026-12-01 07:30",
+      "country": "Japan",
+      "event": "Unemployment Rate",
+      "period": "October",
+      "units": "Percent",
+      "previous": "2.4%",
+      "revised": "",
+      "forecast": "2.4%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.stat.go.jp/english/data/roudou/1543.htm",
+      "note": "Statistics Bureau of Japan, 08:30 JST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 07:50 (unconfirmed)",
+      "country": "Japan",
+      "event": "Capital Spending q/y",
+      "period": "Q3",
+      "units": "Percent y/y",
+      "previous": "1.6%",
+      "revised": "",
+      "forecast": "4.2%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/384-jn-capital-spending-qy",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 08:01 (unconfirmed)",
+      "country": "UK",
+      "event": "BRC Shop Price Index y/y",
+      "period": "November",
+      "units": "Percent y/y",
+      "previous": "2.1%",
+      "revised": "",
+      "forecast": "2.3%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/116-uk-brc-shop-price-index-yy",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 08:30",
+      "country": "Australia",
+      "event": "Building Approvals m/m",
+      "period": "October",
+      "units": "Percent m/m",
+      "previous": "5.1%",
+      "revised": "",
+      "forecast": "-3.8%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.abs.gov.au/release-calendar/future-releases/202612/all",
+      "note": "ABS, 11:30 AEDT",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 08:30",
+      "country": "Australia",
+      "event": "Current Account",
+      "period": "Q3",
+      "units": "AUD billions",
+      "previous": "-27.2B",
+      "revised": "",
+      "forecast": "-25.5B",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.abs.gov.au/release-calendar/future-releases/202612/all",
+      "note": "ABS, 11:30 AEDT",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 08:30",
+      "country": "Japan",
+      "event": "Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "53.7",
+      "revised": "",
+      "forecast": "53.7",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 09:45",
+      "country": "China",
+      "event": "RatingDog Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "52.0",
+      "revised": "",
+      "forecast": "51.4",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global schedule, 09:45 China time",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 13:30 (unconfirmed)",
+      "country": "Australia",
+      "event": "Commodity Prices y/y",
+      "period": "November",
+      "units": "Percent y/y",
+      "previous": "12.5%",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/245-au-commodity-prices-yy",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 15:00 (unconfirmed)",
+      "country": "UK",
+      "event": "Nationwide HPI m/m",
+      "period": "November",
+      "units": "Percent m/m",
+      "previous": "0.0%",
+      "revised": "",
+      "forecast": "-0.2%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 15:30 (unconfirmed)",
+      "country": "Switzerland",
+      "event": "Retail Sales y/y",
+      "period": "October",
+      "units": "Percent y/y",
+      "previous": "1.6%",
+      "revised": "",
+      "forecast": "1.8%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/109-sz-retail-sales-yy",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:15",
+      "country": "Australia",
+      "event": "RBA Gov Bullock Speaks",
+      "period": "Scheduled",
+      "units": "Scheduled remarks",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "High",
+      "source_url": "https://www.rba.gov.au/schedules-events/calendar/",
+      "note": "Reserve Bank of Australia, 19:15 AEDT",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:15",
+      "country": "Spain",
+      "event": "Spanish Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "52.2",
+      "revised": "",
+      "forecast": "52.5",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:30 (unconfirmed)",
+      "country": "Switzerland",
+      "event": "Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "56.7",
+      "revised": "",
+      "forecast": "56.2",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/273-sz-manufacturing-pmi",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:45",
+      "country": "Italy",
+      "event": "Italian Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "49.4",
+      "revised": "",
+      "forecast": "50.0",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:50",
+      "country": "France",
+      "event": "French Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "47.9",
+      "revised": "",
+      "forecast": "47.9",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:55",
+      "country": "Germany",
+      "event": "German Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "55.0",
+      "revised": "",
+      "forecast": "55.0",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 16:55 (unconfirmed)",
+      "country": "UK",
+      "event": "MPC Member Pill Speaks",
+      "period": "Scheduled",
+      "units": "Scheduled remarks",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/850-uk-mpc-member-pill-speaks",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 17:00",
+      "country": "Euro area",
+      "event": "Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "52.9",
+      "revised": "",
+      "forecast": "52.9",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 17:30",
+      "country": "UK",
+      "event": "Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "52.7",
+      "revised": "",
+      "forecast": "52.7",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 18:00",
+      "country": "Euro area",
+      "event": "Core CPI Flash Estimate y/y",
+      "period": "November flash",
+      "units": "Percent y/y",
+      "previous": "2.5%",
+      "revised": "",
+      "forecast": "2.6%",
+      "forecast_source": "Forex Factory",
+      "impact": "Medium",
+      "source_url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar?start=1796079600000&theme=2&type=listMonth",
+      "note": "Eurostat, 11:00 CET",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 18:00",
+      "country": "Euro area",
+      "event": "CPI Flash Estimate y/y",
+      "period": "November flash",
+      "units": "Percent y/y",
+      "previous": "4.0%",
+      "revised": "",
+      "forecast": "3.8%",
+      "forecast_source": "Forex Factory",
+      "impact": "Medium",
+      "source_url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar?start=1796079600000&theme=2&type=listMonth",
+      "note": "Eurostat, 11:00 CET",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 20:50 (unconfirmed)",
+      "country": "UK",
+      "event": "MPC Member Breeden Speaks",
+      "period": "Scheduled",
+      "units": "Scheduled remarks",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/899-uk-mpc-member-breeden-speaks",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 22:30",
+      "country": "Canada",
+      "event": "Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "49.6",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 22:45",
+      "country": "US",
+      "event": "Final Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "54.5",
+      "revised": "",
+      "forecast": "54.5",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates",
+      "note": "S&P Global PMI publication schedule",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:00",
+      "country": "US",
+      "event": "ISM Manufacturing PMI",
+      "period": "November",
+      "units": "Index points",
+      "previous": "55.5",
+      "revised": "",
+      "forecast": "55.0",
+      "forecast_source": "Forex Factory",
+      "impact": "Medium",
+      "source_url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": "ISM and New York Fed calendar, 10:00 EST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:00",
+      "country": "US",
+      "event": "JOLTS Job Openings",
+      "period": "October",
+      "units": "Millions of openings",
+      "previous": "7.52M",
+      "revised": "",
+      "forecast": "7.44M",
+      "forecast_source": "Forex Factory",
+      "impact": "Medium",
+      "source_url": "https://www.bls.gov/schedule/news_release/jolts.htm",
+      "note": "BLS, 10:00 EST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:00",
+      "country": "US",
+      "event": "Construction Spending m/m",
+      "period": "October",
+      "units": "Percent m/m",
+      "previous": "-1.9%",
+      "revised": "",
+      "forecast": "0.7%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": "New York Fed calendar, 10:00 EST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:00",
+      "country": "US",
+      "event": "FOMC Member Bowman Speaks",
+      "period": "Scheduled",
+      "units": "Scheduled remarks",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119615",
+      "note": "House hearing on bank supervision, 10:00 EST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:00",
+      "country": "US",
+      "event": "ISM Manufacturing Prices",
+      "period": "November",
+      "units": "Index points",
+      "previous": "75.2",
+      "revised": "",
+      "forecast": "71.4",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": "Part of the ISM report, 10:00 EST",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:10 (unconfirmed)",
+      "country": "US",
+      "event": "RCM/TIPP Economic Optimism",
+      "period": "December",
+      "units": "Index points",
+      "previous": "48.5",
+      "revised": "",
+      "forecast": "49.3",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/237-us-rcmtipp-economic-optimism",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:15 (unconfirmed)",
+      "country": "US",
+      "event": "Omdia Total Vehicle Sales",
+      "period": "November",
+      "units": "Millions, annualised",
+      "previous": "15.5M",
+      "revised": "",
+      "forecast": "15.8M",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/828-us-omdia-total-vehicle-sales",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:30",
+      "country": "US",
+      "event": "Dallas Fed Texas Retail Outlook Survey",
+      "period": "November",
+      "units": "Survey indexes",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Not rated",
+      "source_url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "note": "10:30 EST, New York Fed calendar.",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-01 23:50 (unconfirmed)",
+      "country": "New Zealand",
+      "event": "GDT Price Index",
+      "period": "Scheduled",
+      "units": "Percent",
+      "previous": "0.0%",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/602-nz-gdt-price-index",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-02 05:30 (unconfirmed)",
+      "country": "US",
+      "event": "API Weekly Statistical Bulletin",
+      "period": "Scheduled",
+      "units": "Weekly petroleum statistics",
+      "previous": "Unavailable",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-02 05:45 (unconfirmed)",
+      "country": "New Zealand",
+      "event": "Building Consents m/m",
+      "period": "October",
+      "units": "Percent m/m",
+      "previous": "-7.9%",
+      "revised": "",
+      "forecast": "Unavailable",
+      "forecast_source": "",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/229-nz-building-consents-mm",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    },
+    {
+      "hkt": "2026-12-02 05:45 (unconfirmed)",
+      "country": "New Zealand",
+      "event": "Overseas Trade Index q/q",
+      "period": "Q3",
+      "units": "Percent q/q",
+      "previous": "-9.0%",
+      "revised": "",
+      "forecast": "3.1%",
+      "forecast_source": "Forex Factory",
+      "impact": "Low",
+      "source_url": "https://www.forexfactory.com/calendar/158-nz-overseas-trade-index-qq",
+      "note": "Forecast-calendar time unconfirmed",
+      "no_trade": ""
+    }
+  ],
+  "calendar_status": "Calendar verified: 36 events checked against Forex Factory, BLS, the New York Fed, S&P Global and other official schedules.",
+  "headlines": [
+    "Gold slips as the dollar firms and December hike expectations rise",
+    "Tech shares lead the US close",
+    "China’s official factory index stays below 50",
+    "Nvidia plans an Israel buildout"
+  ],
+  "corrections": [
+    "No corrections to the previous edition."
+  ],
+  "ai_stories": [
+    {
+      "id": "nvidia",
+      "headline": "Nvidia plans an Israel buildout",
+      "facts": [
+        "Nvidia and AP reported November 30 that Nvidia and four partners plan more than 200,000 Blackwell and Rubin GPUs at data centers in Israel, coming online in phases through 2030.",
+        "The sites are designed for both training models and running them. Announcement gives planned capacity and rollout, without proof that every phase will arrive on schedule."
+      ],
+      "sources": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+        "https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe"
+      ],
+      "paragraph": "An AI model needs computers both to learn from examples and to produce answers after training. Think of a workshop needing equipment for developing a product and then making it repeatedly. Nvidia and four partners plan to install more than 200,000 Blackwell and Rubin GPUs, chips that perform many calculations together, at data centres in Israel. Nvidia and AP reported the plan on November 30. The sites are designed for both training models and running them, with capacity coming online in phases through 2030. Whether every phase will arrive on schedule remains open, since the announcement describes a planned rollout.",
+      "edited": "none",
+      "explainer": "GPT-6.1 Sol"
+    },
+    {
+      "id": "nuvacore",
+      "headline": "Nuvacore pitches a different chip for AI",
+      "facts": [
+        "Nuvacore is developing a general-purpose CPU for AI data centers, where running code and searching the web can accompany model use. Axios said it is finalizing a Coatue-led round of more than US$200 million at around US$2.2 billion. Reuters and TechCrunch reported the funds as raised, so closure remains unverified.",
+        "The chief executive told TechCrunch the chip design is still in its early stages. Speed and efficiency at scale are unproven."
+      ],
+      "sources": [
+        "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+        "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "https://www.investing.com/news/stock-market-news/chip-startup-nuvacore-raises-more-than-200-million-at-22-billion-valuation-to-build-new-cpu-5055980"
+      ],
+      "paragraph": "Using an AI model can involve ordinary computing jobs alongside generating an answer, such as running code or searching the web. Think of a workshop needing general tools as well as specialised equipment. Nuvacore is developing a CPU, a general-purpose processor, for AI data centres handling this mix of work. Reports describe a financing round exceeding US$200 million led by Coatue at around a US$2.2 billion valuation. Axios said it was being finalised, leaving closure unverified. The chief executive told TechCrunch the chip design remains in its early stages. Its speed and efficiency across large deployments remain unproven.",
+      "edited": "none",
+      "explainer": "GPT-6.1 Sol"
+    }
+  ],
+  "macro": {
+    "data": {
+      "source": "FRED, Federal Reserve Bank of St. Louis. Series page: https://fred.stlouisfed.org/series/<ID>",
+      "fetched_utc": "2026-11-30T23:14Z",
+      "series": {
+        "PAYEMS": {
+          "label": "Nonfarm payrolls, thousands",
+          "latest": [
+            "2026-10-01",
+            159293.0
+          ],
+          "previous": [
+            "2026-09-01",
+            159128.0
+          ],
+          "year_earlier": [
+            "2025-10-01",
+            158408.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/PAYEMS"
+        },
+        "UNRATE": {
+          "label": "Unemployment rate, %",
+          "latest": [
+            "2026-10-01",
+            4.1
+          ],
+          "previous": [
+            "2026-09-01",
+            4.2
+          ],
+          "year_earlier": [
+            "2025-09-01",
+            4.4
+          ],
+          "url": "https://fred.stlouisfed.org/series/UNRATE"
+        },
+        "ICSA": {
+          "label": "Initial jobless claims, weekly",
+          "latest": [
+            "2026-11-21",
+            189000.0
+          ],
+          "previous": [
+            "2026-11-14",
+            202000.0
+          ],
+          "year_earlier": [
+            "2025-11-15",
+            222000.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/ICSA"
+        },
+        "CPIAUCNS": {
+          "label": "CPI, index, not seasonally adjusted (BLS headline y/y basis)",
+          "latest": [
+            "2026-10-01",
+            337.511
+          ],
+          "previous": [
+            "2026-09-01",
+            336.94
+          ],
+          "year_earlier": [
+            "2025-09-01",
+            324.8
+          ],
+          "url": "https://fred.stlouisfed.org/series/CPIAUCNS"
+        },
+        "CPILFENS": {
+          "label": "Core CPI, index, not seasonally adjusted (BLS headline y/y basis)",
+          "latest": [
+            "2026-10-01",
+            339.921
+          ],
+          "previous": [
+            "2026-09-01",
+            339.287
+          ],
+          "year_earlier": [
+            "2025-09-01",
+            330.804
+          ],
+          "url": "https://fred.stlouisfed.org/series/CPILFENS"
+        },
+        "PCEPILFE": {
+          "label": "Core PCE, index",
+          "latest": [
+            "2026-10-01",
+            131.312
+          ],
+          "previous": [
+            "2026-09-01",
+            130.929
+          ],
+          "year_earlier": [
+            "2025-10-01",
+            127.165
+          ],
+          "url": "https://fred.stlouisfed.org/series/PCEPILFE"
+        },
+        "T10YIE": {
+          "label": "10y breakeven inflation, %",
+          "latest": [
+            "2026-11-30",
+            2.15
+          ],
+          "previous": [
+            "2026-11-27",
+            2.15
+          ],
+          "year_earlier": [
+            "2025-11-28",
+            2.23
+          ],
+          "url": "https://fred.stlouisfed.org/series/T10YIE"
+        },
+        "DFF": {
+          "label": "Effective fed funds, %",
+          "latest": [
+            "2026-11-27",
+            3.88
+          ],
+          "previous": [
+            "2026-11-26",
+            3.88
+          ],
+          "year_earlier": [
+            "2025-11-27",
+            3.88
+          ],
+          "url": "https://fred.stlouisfed.org/series/DFF"
+        },
+        "DGS2": {
+          "label": "2y Treasury yield, %",
+          "latest": [
+            "2026-11-27",
+            4.69
+          ],
+          "previous": [
+            "2026-11-25",
+            4.61
+          ],
+          "year_earlier": [
+            "2025-11-26",
+            3.45
+          ],
+          "url": "https://fred.stlouisfed.org/series/DGS2"
+        },
+        "DGS10": {
+          "label": "10y Treasury yield, %",
+          "latest": [
+            "2026-11-27",
+            4.94
+          ],
+          "previous": [
+            "2026-11-25",
+            4.85
+          ],
+          "year_earlier": [
+            "2025-11-26",
+            4.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        "DFII10": {
+          "label": "10y real yield (TIPS), %",
+          "latest": [
+            "2026-11-27",
+            2.79
+          ],
+          "previous": [
+            "2026-11-25",
+            2.73
+          ],
+          "year_earlier": [
+            "2025-11-26",
+            1.77
+          ],
+          "url": "https://fred.stlouisfed.org/series/DFII10"
+        },
+        "DTWEXBGS": {
+          "label": "Broad dollar index",
+          "latest": [
+            "2026-11-27",
+            123.9881
+          ],
+          "previous": [
+            "2026-11-25",
+            124.1034
+          ],
+          "year_earlier": [
+            "2025-11-26",
+            121.2437
+          ],
+          "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+        },
+        "A191RP1Q027SBEA": {
+          "label": "Nominal GDP growth, % q/q annualised",
+          "latest": [
+            "2026-07-01",
+            6.2
+          ],
+          "previous": [
+            "2026-04-01",
+            8.5
+          ],
+          "year_earlier": [
+            "2025-07-01",
+            7.4
+          ],
+          "url": "https://fred.stlouisfed.org/series/A191RP1Q027SBEA"
+        },
+        "A191RL1Q225SBEA": {
+          "label": "Real GDP growth, % q/q annualised",
+          "latest": [
+            "2026-07-01",
+            4.3
+          ],
+          "previous": [
+            "2026-04-01",
+            2.2
+          ],
+          "year_earlier": [
+            "2025-07-01",
+            3.9
+          ],
+          "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
+        },
+        "GFDEGDQ188S": {
+          "label": "Federal debt, % of GDP",
+          "latest": [
+            "2026-04-01",
+            121.18773
+          ],
+          "previous": [
+            "2026-01-01",
+            122.43805
+          ],
+          "year_earlier": [
+            "2025-04-01",
+            118.22156
+          ],
+          "url": "https://fred.stlouisfed.org/series/GFDEGDQ188S"
+        },
+        "GFDEBTN": {
+          "label": "Federal debt, $ millions",
+          "latest": [
+            "2026-04-01",
+            39462398.0
+          ],
+          "previous": [
+            "2026-01-01",
+            39065421.0
+          ],
+          "year_earlier": [
+            "2025-04-01",
+            36211469.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/GFDEBTN"
+        },
+        "FGRECPT": {
+          "label": "Federal receipts, $ billions annual rate",
+          "latest": [
+            "2026-07-01",
+            6096.99
+          ],
+          "previous": [
+            "2026-04-01",
+            6047.625
+          ],
+          "year_earlier": [
+            "2025-07-01",
+            5820.45
+          ],
+          "url": "https://fred.stlouisfed.org/series/FGRECPT"
+        },
+        "A091RC1Q027SBEA": {
+          "label": "Federal interest payments, $ billions annual rate",
+          "latest": [
+            "2026-07-01",
+            1328.827
+          ],
+          "previous": [
+            "2026-04-01",
+            1279.734
+          ],
+          "year_earlier": [
+            "2025-07-01",
+            1238.252
+          ],
+          "url": "https://fred.stlouisfed.org/series/A091RC1Q027SBEA"
+        },
+        "FYFSGDA188S": {
+          "label": "Federal deficit (-) or surplus, % of GDP, annual",
+          "latest": [
+            "2025-01-01",
+            -5.7527
+          ],
+          "previous": [
+            "2024-01-01",
+            -6.2381
+          ],
+          "year_earlier": [
+            "2024-01-01",
+            -6.2381
+          ],
+          "url": "https://fred.stlouisfed.org/series/FYFSGDA188S"
+        },
+        "WALCL": {
+          "label": "Fed balance sheet, $ millions",
+          "latest": [
+            "2026-11-25",
+            6732044.0
+          ],
+          "previous": [
+            "2026-11-18",
+            6741452.0
+          ],
+          "year_earlier": [
+            "2025-11-19",
+            6555283.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/WALCL"
+        },
+        "M2SL": {
+          "label": "M2 money supply, $ billions",
+          "latest": [
+            "2026-10-01",
+            23532.8
+          ],
+          "previous": [
+            "2026-09-01",
+            23414.3
+          ],
+          "year_earlier": [
+            "2025-10-01",
+            22223.1
+          ],
+          "url": "https://fred.stlouisfed.org/series/M2SL"
+        },
+        "FDHBFIN": {
+          "label": "Foreign holdings of Treasuries, $ billions",
+          "latest": [
+            "2026-01-01",
+            9355.0
+          ],
+          "previous": [
+            "2025-10-01",
+            9269.5
+          ],
+          "year_earlier": [
+            "2025-01-01",
+            9052.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/FDHBFIN"
+        },
+        "TNWBSHNO": {
+          "label": "Household net worth, $ millions",
+          "latest": [
+            "2026-04-01",
+            195870496.0
+          ],
+          "previous": [
+            "2026-01-01",
+            183067096.0
+          ],
+          "year_earlier": [
+            "2025-04-01",
+            175246515.0
+          ],
+          "url": "https://fred.stlouisfed.org/series/TNWBSHNO"
+        }
+      },
+      "derived": {
+        "payrolls_change_k": {
+          "value": 165.0,
+          "previous_period": 60.0,
+          "year_earlier": null,
+          "formula": "PAYEMS latest month minus the month before (thousands)",
+          "as_of": {
+            "PAYEMS": "2026-10-01"
+          }
+        },
+        "cpi_yoy_pct": {
+          "value": 3.91,
+          "previous_period": 3.74,
+          "year_earlier": 2.89,
+          "formula": "CPIAUCNS vs 12 months earlier (matches the BLS headline)",
+          "as_of": {
+            "CPIAUCNS": "2026-10-01"
+          }
+        },
+        "core_cpi_yoy_pct": {
+          "value": 2.76,
+          "previous_period": 2.56,
+          "year_earlier": 2.81,
+          "formula": "CPILFENS vs 12 months earlier (matches the BLS headline)",
+          "as_of": {
+            "CPILFENS": "2026-10-01"
+          }
+        },
+        "core_pce_yoy_pct": {
+          "value": 3.26,
+          "previous_period": 3.14,
+          "year_earlier": 2.7,
+          "formula": "PCEPILFE vs 12 months earlier",
+          "as_of": {
+            "PCEPILFE": "2026-10-01"
+          }
+        },
+        "debt_to_revenue_x": {
+          "value": 6.47,
+          "previous_period": null,
+          "year_earlier": 6.22,
+          "formula": "GFDEBTN/1000 divided by FGRECPT: debt as a multiple of a year's federal revenue",
+          "as_of": {
+            "GFDEBTN": "2026-04-01",
+            "FGRECPT": "2026-07-01"
+          }
+        },
+        "interest_to_revenue_pct": {
+          "value": 21.79,
+          "previous_period": null,
+          "year_earlier": 21.27,
+          "formula": "A091RC1Q027SBEA / FGRECPT x 100: share of federal revenue spent on interest",
+          "as_of": {
+            "A091RC1Q027SBEA": "2026-07-01",
+            "FGRECPT": "2026-07-01"
+          }
+        },
+        "nominal_10y_minus_nominal_growth_pp": {
+          "value": -1.26,
+          "previous_period": null,
+          "year_earlier": -3.4,
+          "formula": "DGS10 minus A191RP1Q027SBEA (one quarter of growth, annualised: noisy)",
+          "as_of": {
+            "DGS10": "2026-11-27",
+            "A191RP1Q027SBEA": "2026-07-01"
+          }
+        },
+        "real_10y_minus_real_growth_pp": {
+          "value": -1.51,
+          "previous_period": null,
+          "year_earlier": -2.13,
+          "formula": "DFII10 minus A191RL1Q225SBEA (one quarter of growth, annualised: noisy)",
+          "as_of": {
+            "DFII10": "2026-11-27",
+            "A191RL1Q225SBEA": "2026-07-01"
+          }
+        },
+        "fed_balance_sheet_yoy_pct": {
+          "value": 2.7,
+          "previous_period": null,
+          "year_earlier": -5.32,
+          "formula": "WALCL vs 52 weeks earlier",
+          "as_of": {
+            "WALCL": "2026-11-25"
+          }
+        },
+        "foreign_treasury_holdings_yoy_pct": {
+          "value": 3.35,
+          "previous_period": null,
+          "year_earlier": 11.64,
+          "formula": "FDHBFIN vs four quarters earlier",
+          "as_of": {
+            "FDHBFIN": "2026-01-01"
+          }
+        },
+        "household_net_worth_to_m2_x": {
+          "value": 8.32,
+          "previous_period": null,
+          "year_earlier": 7.89,
+          "formula": "TNWBSHNO/1000 divided by M2SL: household net worth per dollar of M2",
+          "as_of": {
+            "TNWBSHNO": "2026-04-01",
+            "M2SL": "2026-10-01"
+          }
+        }
+      },
+      "unavailable": []
+    },
+    "data_notes": {
+      "cpi_yoy_pct": "The raw October derived rate compares October 2026 with September 2025. October 2025 is missing. Use the official Unavailable value for October annual CPI and core CPI."
+    },
+    "us_data_rows": [
+      {
+        "indicator": "Nonfarm payrolls change",
+        "latest": "+165k",
+        "previous": "+60k",
+        "period": "October, released 6 Nov. September revised from +29k",
+        "source": "FRED / official release",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "indicator": "Unemployment rate",
+        "latest": "4.1%",
+        "previous": "4.2%",
+        "period": "October versus September, released 6 Nov",
+        "source": "FRED / official release",
+        "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      },
+      {
+        "indicator": "Initial jobless claims",
+        "latest": "189k",
+        "previous": "202k",
+        "period": "Week to 21 Nov, released 25 Nov. Prior revised from 203k",
+        "source": "US Labor Department",
+        "url": "https://www.dol.gov/ui/data.pdf"
+      },
+      {
+        "indicator": "CPI y/y",
+        "latest": "Unavailable",
+        "previous": "3.74%",
+        "period": "October annual rate missing per BLS, 10 Nov. September from the unadjusted index",
+        "source": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/cpi.htm"
+      },
+      {
+        "indicator": "CPI m/m",
+        "latest": "+0.4%",
+        "previous": "+0.6%",
+        "period": "October versus September, released 10 Nov",
+        "source": "US Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/cpi.htm"
+      },
+      {
+        "indicator": "Core PCE y/y",
+        "latest": "3.3%",
+        "previous": "3.1%",
+        "period": "October versus September, 25 Nov BEA and FRED series rounded to one decimal",
+        "source": "BEA / FRED",
+        "url": "https://bea.gov/sites/default/files/2026-11/pi1026.pdf"
+      },
+      {
+        "indicator": "10-year real yield",
+        "latest": "2.78%",
+        "previous": "2.79%",
+        "period": "30 Nov versus 27 Nov, US Treasury real curve",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202611"
+      },
+      {
+        "indicator": "10-year breakeven inflation",
+        "latest": "2.15%",
+        "previous": "2.15%",
+        "period": "30 Nov versus 27 Nov, FRED",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/T10YIE"
+      },
+      {
+        "indicator": "Broad dollar index",
+        "latest": "123.9881",
+        "previous": "124.1034",
+        "period": "27 Nov versus 25 Nov, FRED broad trade-weighted index. Stale for this session.",
+        "source": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+      },
+      {
+        "indicator": "Headline PPI m/m",
+        "latest": "+0.3%",
+        "previous": "+1.4%",
+        "period": "October versus September, 13 Nov release. September revised from +1.3%",
+        "source": "BLS",
+        "url": "https://www.bls.gov/news.release/archives/ppi_11132026.htm"
+      }
+    ],
+    "fedpath": [
+      {
+        "meeting": "9 Dec 2026",
+        "hold": "Not listed",
+        "cut": "Unavailable",
+        "hike": "97.8%",
+        "split": "+25bp 97.8%, +50bp 2.2%",
+        "change": "+2.0pp",
+        "source": "Investing.com Fed Rate Monitor",
+        "observed_hkt": "2026-12-01T06:55+08:00",
+        "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+      },
+      {
+        "meeting": "27 Jan 2027",
+        "hold": "Not listed",
+        "cut": "Unavailable",
+        "hike": "See bands",
+        "split": "+25bp 32.5%, +50bp 66.0%, +75bp 1.5%",
+        "change": "−0.3pp",
+        "source": "Investing.com Fed Rate Monitor",
+        "observed_hkt": "2026-12-01T06:55+08:00",
+        "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+      },
+      {
+        "meeting": "17 Mar 2027",
+        "hold": "Not listed",
+        "cut": "Unavailable",
+        "hike": "See bands",
+        "split": "+25bp 10.7%, +50bp 43.5%, +75bp 44.8%, +100bp 1.0%",
+        "change": "−0.7pp",
+        "source": "Investing.com Fed Rate Monitor",
+        "observed_hkt": "2026-12-01T06:55+08:00",
+        "url": "https://www.investing.com/central-banks/fed-rate-monitor"
+      }
+    ],
+    "lens": {
+      "mechanics": "When spending grows faster than output, prices tend to rise. Gold pays no interest, so it competes with what cash and bonds earn after inflation.",
+      "data": "Three readings matter. <a href=\"https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf\">October core PCE inflation was 3.3% year on year</a>, supporting a tighter policy backdrop. <a href=\"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value_month=202611\">Monday’s 10-year real yield slipped to 2.78%</a>, trimming the return forgone by holding gold. <a href=\"https://fred.stlouisfed.org/series/T10YIE\">Monday’s 10-year breakeven held at 2.15%</a>, so inflation compensation was steady. Gold fell even with the slightly lower real yield. <a href=\"https://ca.marketscreener.com/news/gold-heads-for-third-monthly-decline-as-interest-rate-outlook-weighs-ce7851dedf8ef02d\">Reuters cited a stronger dollar and expectations of higher policy rates</a>.",
+      "unsustainable": "Like a household whose interest bill takes more of its income, the government has less room for other spending when interest consumes a growing share of revenue. Smaller deficits, restructuring, transfers and money creation spread the adjustment differently.",
+      "would_change": "<a href=\"https://www.newyorkfed.org/research/calendars/i-dec26.html\">US ISM manufacturing and JOLTS are both due Tuesday at 23:00 HKT</a>. Together they could shift rate expectations if orders or job openings surprise.",
+      "check": "Debt-cycle read checked (GPT-6.1 Sol): 9 of 9 checks passed.",
+      "verification": [
+        {
+          "check": 1,
+          "pass": true,
+          "reason": "All card and Long view figures reconcile to macro.json or dated official sources, including the newer Treasury yield and the New York Fed release calendar."
+        },
+        {
+          "check": 2,
+          "pass": true,
+          "reason": "The card explains inflation and gold’s competition with after-inflation bond returns before interpreting the readings."
+        },
+        {
+          "check": 3,
+          "pass": true,
+          "reason": "Three readings are counted and tied to core PCE, real yields and breakeven inflation in the US data table."
+        },
+        {
+          "check": 4,
+          "pass": true,
+          "reason": "The card uses one household comparison and the Long view adds no further comparison or body imagery."
+        },
+        {
+          "check": 5,
+          "pass": true,
+          "reason": "The card states the real-return mechanism, applies current readings and identifies dollar and policy-rate expectations as competing influences when gold falls despite a lower real yield."
+        },
+        {
+          "check": 6,
+          "pass": true,
+          "reason": "Both blocks discuss after-inflation returns and cash purchasing power."
+        },
+        {
+          "check": 7,
+          "pass": true,
+          "reason": "The card identifies rising interest costs relative to revenue and names ISM manufacturing and JOLTS at 23:00 HKT as concrete tests."
+        },
+        {
+          "check": 8,
+          "pass": true,
+          "reason": "The supplied analysis contains no unsupported Dalio personal view or impersonation."
+        },
+        {
+          "check": 9,
+          "pass": true,
+          "reason": "The blocks explain conditional asset effects without buy, sell, sizing or allocation instructions."
+        }
+      ]
+    },
+    "longview": {
+      "status": "updated",
+      "since": "2026-12-01",
+      "rows": [
+        {
+          "indicator": "Federal debt / GDP",
+          "latest": "121.19%",
+          "year_earlier": "118.22%",
+          "as_of": "Q2 2026"
+        },
+        {
+          "indicator": "Federal debt / annual revenue",
+          "latest": "6.47x",
+          "year_earlier": "6.22x",
+          "as_of": "Q2 debt / Q3 receipts; mixed periods"
+        },
+        {
+          "indicator": "Interest / federal revenue",
+          "latest": "21.79%",
+          "year_earlier": "21.27%",
+          "as_of": "Q3 2026"
+        },
+        {
+          "indicator": "10-year yield minus nominal GDP growth",
+          "latest": "−1.26pp",
+          "year_earlier": "−3.40pp",
+          "as_of": "27 Nov FRED yield / Q3 annualised growth"
+        },
+        {
+          "indicator": "Real 10-year yield minus real GDP growth",
+          "latest": "−1.51pp",
+          "year_earlier": "−2.13pp",
+          "as_of": "27 Nov FRED yield / Q3 annualised growth"
+        },
+        {
+          "indicator": "Fed balance sheet y/y",
+          "latest": "+2.70%",
+          "year_earlier": "−5.32%",
+          "as_of": "25 Nov 2026"
+        },
+        {
+          "indicator": "Foreign Treasury holdings y/y",
+          "latest": "+3.35%",
+          "year_earlier": "+11.64%",
+          "as_of": "Q1 2026; stale"
+        },
+        {
+          "indicator": "Household net worth / M2",
+          "latest": "8.32x",
+          "year_earlier": "7.89x",
+          "as_of": "Q2 net worth / October M2; mixed periods"
+        }
+      ],
+      "cycle": "Debt remains high relative to annual receipts, with the ratio up from a year earlier. Interest also takes a larger share of revenue. The negative yield-growth gaps narrowed in this update as FRED picked up Friday’s higher rates. One quarter of annualised growth is a noisy guide to long-run debt service.",
+      "asset_classes": "Positive after-inflation Treasury yields compete with gold. Cash earns short-term interest and loses buying power if prices rise faster. If debt pressure leads to easing that cuts real returns, gold can gain through that channel. Bonds depend on inflation and repayment terms, while stocks depend on productivity and profits outrunning financing costs."
+    }
+  }
+}
